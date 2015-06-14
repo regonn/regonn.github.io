@@ -6,7 +6,8 @@ baseurl: "" # the subpath of your site, e.g. /blog/
 url: "http://regonn.github.io" # the base hostname & protocol for your site
 twitter_username: regonn314
 github_username:  regonn
-gems: [jekyll-assets]
+gems:
+  - jekyll-assets
 
 # Build settings
 markdown: kramdown
