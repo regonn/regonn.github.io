@@ -3,8 +3,6 @@
 ---
 @charset "utf-8";
 
-
-
 // Our variables
 $base-font-family: Helvetica, Arial, sans-serif;
 $base-font-size:   16px;
@@ -22,7 +20,7 @@ $grey-color-light: lighten($grey-color, 40%);
 $grey-color-dark:  darken($grey-color, 25%);
 
 // Width of the content area
-$content-width:    800px;
+$content-width:    700px;
 
 $on-palm:          600px;
 $on-laptop:        800px;
@@ -50,3 +48,24 @@ $on-laptop:        800px;
         "layout",
         "syntax-highlighting"
 ;
+
+.post-content {
+  h2 {
+    border-left-color: black;
+    border-left-width: 10px;
+    border-left-style: solid;
+    padding-left: 10px;
+    margin-top: 50px;
+    margin-bottom: 10px;
+  }
+}
+
+strong {
+  font-size: 1.1em;
+}
+
+.post-header {
+  iframe {
+    margin-top: -7px;
+  }
+}
