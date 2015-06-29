@@ -5,4 +5,4 @@ permalink: /about/
 ---
 
 渋谷で働くゆとりプログラマです。
-Ruby on Rails, Atom, Swift, Rustあたりに興味持ってます。
+Ruby on Rails, Atom, Swift, Rust, React.jsあたりに興味持ってます。
