@@ -4,7 +4,7 @@ title:  "ベンチャーで新卒が一人前になるということ"
 date:   2015-6-14 13:48:05
 categories: 'programmer'
 ---
-![職人技術](/images/2015-06-14-to-become-fully-qualified.jpg)
+![職人技術](http://regonn.github.io/images/2015-06-14-to-become-fully-qualified.jpg)
 
 ## 一人前になるとは？
 私が務めているソニックガーデンでは、新卒で入る場合に弟子制度というものがあります。
@@ -16,7 +16,7 @@ categories: 'programmer'
 
 今まで私は一人前になるということは次のようなことだと思ってました。
 
-![いままで、思っていた一人前になるというイメージ図](/images/2015-06-14-to-become-fully-qualified1.png)
+![いままで、思っていた一人前になるというイメージ図](http://regonn.github.io/images/2015-06-14-to-become-fully-qualified1.png)
 
 試験であったり、何かの基準であったりを達成することで、
 師匠に認められ、一人前になり色々任されることが増えて、「◯◯の役職になったから予算を多く扱える」
@@ -56,7 +56,7 @@ categories: 'programmer'
 最初の自分のイメージですと、**一人前⇒できることが増える** という順序になっていましたが、
 実際は逆で **できることを増やす⇒一人前** が成り立ちます。
 
-![気がつけば一人前になっていたというイメージ図](/images/2015-06-14-to-become-fully-qualified2.png)
+![気がつけば一人前になっていたというイメージ図](http://regonn.github.io/images/2015-06-14-to-become-fully-qualified2.png)
 
 つまり、 **弟子と師匠という 線引をせずにやってみる・参加してみて、できることを増やす** ことが
 一人前になるために必要な道なのだとわかりました。
