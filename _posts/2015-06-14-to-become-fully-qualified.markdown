@@ -7,7 +7,7 @@ categories: 'programmer'
 ![職人技術](http://regonn.github.io/images/2015-06-14-to-become-fully-qualified.jpg)
 
 ## 一人前になるとは？
-私が務めているソニックガーデンでは、新卒で入る場合に弟子制度というものがあります。
+私が勤めているソニックガーデンでは、新卒で入る場合に弟子制度というものがあります。
 
 [「修行」「弟子」「関門」「脱落」の謎を解け！　精鋭部隊が集まる採用の秘密](http://www.sonicgarden.jp/216)
 
