@@ -3,6 +3,8 @@ layout: post
 title:  "新米プログラマが身につけておきたいデバッグに必要な３つのこと"
 date:   2015-07-12 13:48:05
 categories: 'programmer'
+desc: "プログラミングをやっていると、必ず出くわすデバッグ作業について、注意を受けた3つのことについて書いています。"
+keywords: "プログラミング, デバッグ, 新米プログラマ, ノウハウ, 効率"
 ---
 ![PCを覗きこむ男性](http://regonn.github.io/images/2015-07-12-debug.jpg)
 
