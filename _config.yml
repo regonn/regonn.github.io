@@ -9,3 +9,5 @@ github_username:  regonn
 
 # Build settings
 markdown: kramdown
+gems:
+  - jekyll-sitemap
