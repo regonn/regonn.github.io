@@ -5,7 +5,7 @@
 
 // Our variables
 $base-font-family: Helvetica, Arial, sans-serif;
-$base-font-size:   16px;
+$base-font-size:   18px;
 $small-font-size:  $base-font-size * 0.875;
 $base-line-height: 1.5;
 
@@ -65,6 +65,10 @@ $on-laptop:        800px;
     border-bottom-style: solid;
     margin-top: 20px;
     margin-bottom: 15px;
+  }
+
+  p {
+    font-size: $base-font-size
   }
 }
 

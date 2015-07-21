@@ -7,7 +7,10 @@ url: "http://regonn.github.io" # the base hostname & protocol for your site
 twitter_username: regonn314
 github_username:  regonn
 
-# Build settings
-markdown: kramdown
+redcarpet:
+  extensions: []
+
+markdown: redcarpet
 gems:
   - jekyll-sitemap
+  - redcarpet
