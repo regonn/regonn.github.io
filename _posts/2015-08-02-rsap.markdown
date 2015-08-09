@@ -6,7 +6,7 @@ categories: 'programmer'
 desc: "新米プログラマが成長するために、一人前のプログラマが普段から行っているRSAPについてソニックガーデンでのやりとりも含めて考えてみました。"
 keywords: "プログラミング, 質問, 新米プログラマ, ノウハウ"
 ---
-![結果にコミットできてない人](/images/2015-08-02-rsap.jpg)
+![結果にコミットできてない人](http://regonn.github.io/images/2015-08-02-rsap.jpg)
 ## だれでもプログラミングで行き詰まる時
 プログラミングを始めたばかりの人だと、プログラミングをしていて実装に行き詰まることが多くあります。
 もちろん、一人前のプログラマでも新しい技術を使うときとかには、行き詰まることもあります。
@@ -21,7 +21,7 @@ keywords: "プログラミング, 質問, 新米プログラマ, ノウハウ"
 RSAPについて順に説明していきます。
 
 ### R(ead the documentation or error)
-<img class='post-image' src='/images/2015-08-02-r.jpg' alt='本を読む女性'>
+<img class='post-image' src='http://regonn.github.io/images/2015-08-02-r.jpg' alt='本を読む女性'>
 
 **公式ドキュメントとエラーをちゃんと読もう** ということです。
 オープンソースのライブラリであれば、大抵ドキュメントも更新されていますし、公式のチュートリアルもあることが多いです。
@@ -40,7 +40,7 @@ RSAPについて順に説明していきます。
 より開発を進めやすくなると思います。
 
 ### S(earch Google)
-<img class='post-image' src='/images/2015-08-02-s.jpg' alt='検索画面'>
+<img class='post-image' src='http://regonn.github.io/images/2015-08-02-s.jpg' alt='検索画面'>
 
 [ググレカス](http://d.hatena.ne.jp/keyword/%A5%B0%A5%B0%A5%EC%A5%AB%A5%B9)です。大事なことですが、
 **調べ方にもやはりコツはあったりします** 。
@@ -57,7 +57,7 @@ RSAPについて順に説明していきます。
 ただし、プログラミング言語が違うと同じ言葉でも概念が変わったりするので、そこら辺は注意が必要です。
 
 ### A(sk your friends for help)
-<img class='post-image' src='/images/2015-08-02-a.jpg' alt='アヒルさん達が会話をしている'>
+<img class='post-image' src='http://regonn.github.io/images/2015-08-02-a.jpg' alt='アヒルさん達が会話をしている'>
 
 ここまでやってみて解決しなければ次は他の人に尋ねる(助けを求める)段階です。もちろん相手だって暇ではないので、なるべく手短に済ませることがお互いに負担が少ないですが、
 **尋ねる相手は神ではないので、1のことを喋って10のことを理解できません** 違う作業をしていることだってありますし、昔書いたコードで思い出すのに時間がかかるかもしれません。
@@ -69,7 +69,7 @@ RSAPについて順に説明していきます。
 **自分以外の物に説明するために要点を整理して、自分の考えなどをアウトプットしていくうちに自然と自分の中で答えが生まれてくる** ようになるみたいです。
 
 ### P(ost on Stack Overflow)
-<img class='post-image' src='/images/2015-08-02-p.jpg' alt='困っているプログラマ'>
+<img class='post-image' src='http://regonn.github.io/images/2015-08-02-p.jpg' alt='困っているプログラマ'>
 
 自分達の手に負えないような場合には、ネットで尋ねてしまいましょう。もしかしたら、今後も同じ問題で詰まっている人の助けになるかもしれません。
 英語の [stack over flow](http://stackoverflow.com/) は有名ですが、日本語版の [stack over flow](http://ja.stackoverflow.com/) や [teratail](https://teratail.com/) を使って質問することができます。
