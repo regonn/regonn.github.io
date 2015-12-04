@@ -1,13 +1,13 @@
 ---
 layout: post
 title:  "素直なコード #sgadvent"
-date:   2015-12-01 08:00:00
+date:   2015-12-05 08:00:00
 categories: 'programmer'
 desc: "ソニックガーデンアドベントカレンダー2015 5日目の記事。以前 島根で行われた松江Ruby会議06でコードを書いて「素直なコードですね」と言われたので、そのことについて"
 keywords: "ソニックガーデン, アドベントカレンダー, 素直なコード, プログラミング"
 ---
 
-![クリスマス](http://regonn.github.io/images/2015-12-02-honest-code.jpg)
+![クリスマス](http://regonn.github.io/images/2015-12-05-honest-code.jpg)
 
 ## 素直なコード？
 
