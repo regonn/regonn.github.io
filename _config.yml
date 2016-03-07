@@ -10,7 +10,7 @@ github_username:  regonn
 redcarpet:
   extensions: []
 
-markdown: redcarpet
+markdown: kramdown
 gems:
   - jekyll-sitemap
-  - redcarpet
+  - kramdown
