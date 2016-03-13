@@ -4,13 +4,12 @@ email: regonn@sonicgarden.jp
 description: "渋谷のゆとりプログラマのブログ"
 baseurl: "" # the subpath of your site, e.g. /blog/
 url: "http://regonn.github.io" # the base hostname & protocol for your site
-twitter_username: regonn314
 github_username:  regonn
-
-redcarpet:
-  extensions: []
+paginate: 4
+paginate_path: "blog/page:num"
 
 markdown: kramdown
 gems:
   - jekyll-sitemap
   - kramdown
+  - jekyll-paginate
