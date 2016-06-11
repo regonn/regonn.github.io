@@ -9,7 +9,7 @@ keywords: "プログラミング,freeCodeCamp,勉強会運営"
 
 ![freeCodeCamp](https://regonn.github.io/images/2016-06-11-free-code-camp.jpg)
 
-最初に宣伝させてもらいますと、freeCodeCamp というサービスを御存知ですか？
+最初に宣伝させてもらいますと、[freeCodeCamp](https://www.freecodecamp.com) というサービスを御存知ですか？
 
 オープンソースベースの無料でプログラミング(javascript)が学習できるサービスです。
 
