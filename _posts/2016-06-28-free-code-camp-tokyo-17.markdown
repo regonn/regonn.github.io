@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "freeCodeCamp Tokyo 勉強会 #17 の開催レポート"
+title: "【動画付き】freeCodeCamp Tokyo 勉強会 #17 の開催レポート"
 date: "2016-06-28 08:34:01 +0900"
 categories: 'programmer'
 desc: "freeCodeCamp Tokyo 勉強会 第17回目の開催レポート"
