@@ -5,7 +5,7 @@ permalink: /about/
 ---
 
 渋谷で働くゆとりプログラマです。
-Ruby on Rails, Atom, Swift を仕事で使っていて、趣味で Rust, Javascript に興味持ってます。
+Ruby on Rails を仕事で使っていて、Javascript に興味持ってます。
 
 Free Code Camp Tokyoの管理者やってます。世界の人達とプログラミングを一緒に学びたい人は参加してみてください。
 
