@@ -6,8 +6,7 @@ categories: 'programmer'
 desc: "ソニックガーデンアドベントカレンダー2015 15日目の記事。私が普段行っているペアプログラミングで学んでいること。"
 keywords: "ソニックガーデン, アドベントカレンダー, ペアプログラミング"
 ---
-
-![教師が教える](http://regonn.github.io/images/2015-12-15-pair-programming.jpg)
+<amp-img src="https://regonn.github.io/images/2015-12-15-pair-programming.jpg" alt="教師が教える" width="670px" height="480px"></amp-img>
 
 ## ペアプログラミング
 この記事は[ソニックガーデン Advent Calendar 2015](http://www.adventar.org/calendars/855)の15日目の記事です。

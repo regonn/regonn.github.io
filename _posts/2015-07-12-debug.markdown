@@ -6,7 +6,8 @@ categories: 'programmer'
 desc: "プログラミングをやっていると、必ず出くわすデバッグ作業について、注意を受けた3つのことについて書いています。"
 keywords: "プログラミング, デバッグ, 新米プログラマ, ノウハウ, 効率"
 ---
-![PCを覗きこむ男性](http://regonn.github.io/images/2015-07-12-debug.jpg)
+
+<amp-img src="https://regonn.github.io/images/2015-07-12-debug.jpg" alt="PCを覗き込む男性" width="670px" height="480px"></amp-img>
 
 ## 誰もが陥るデバッグの悪夢
 プログラミングをしている人なら、常日頃デバッグ作業で悩まされているはずです。

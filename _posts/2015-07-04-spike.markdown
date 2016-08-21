@@ -6,7 +6,8 @@ categories: 'programmer'
 desc: "プログラミングにおいて大事な スパイクを打つ という作業について書きました。"
 keywords: "ライブ設計, スパイク, アジャイル, タスク, プログラミング"
 ---
-![ロッククライミング](http://regonn.github.io/images/2015-07-04-spike.png)
+
+<amp-img src="https://regonn.github.io/images/2015-07-04-spike.png" alt="ロッククライミング" width="670px" height="480px"></amp-img>
 
 ## 求められるライブ設計力！
 
@@ -26,10 +27,8 @@ keywords: "ライブ設計, スパイク, アジャイル, タスク, プログ�
 という流れを同じミーティング内でおこない、その場で設計ができていないといけません。
 
 なぜ、この方法でうまくいくのか気になった人は弊社代表倉貫の著書に詳しく書かれていますのでご一読下さい。
-<a href="http://www.amazon.co.jp/gp/product/4534051948/ref=as_li_ss_tl?ie=UTF8&camp=247&creative=7399&creativeASIN=4534051948&linkCode=as2&tag=regonns-22">
-「納品」をなくせばうまくいくソフトウェア業界の"常識"を変えるビジネスモデル
-</a>
-<img src="http://ir-jp.amazon-adsystem.com/e/ir?t=regonns-22&l=as2&o=9&a=4534051948" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" />
+
+[「納品」をなくせばうまくいくソフトウェア業界の"常識"を変えるビジネスモデル](http://amzn.to/2b7lpXF)
 
 私は修行中の身で、技術的にも知らないことが多いです、そんな状態ではその場で構築していくライブ設計は難しいです。
 ではどうやってライブ設計力を鍛えていくのかというと、そこで **スパイク** の登場です。
@@ -49,8 +48,8 @@ keywords: "ライブ設計, スパイク, アジャイル, タスク, プログ�
 ## スパイクを打つ流れ
 
 スパイクを打つ際の流れを図にしてみました。それぞれを順に見ていきます。
-![スパイクを打つ流れ](http://regonn.github.io/images/2015-07-04-spike1.png)
 
+<amp-img src="https://regonn.github.io/images/2015-07-04-spike1.png" alt="スパイクを打つ流れ" width="670px" height="480px"></amp-img>
 
 ### (1)タスクのゴールを決める
 最初にタスクのゴールを決めます。これは、以前の記事

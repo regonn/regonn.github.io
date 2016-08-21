@@ -8,9 +8,7 @@ keywords: "弱いつながり, 東浩紀, 感想, 書籍, ノイズ"
 ---
 
 [ゲンロンカフェ](http://genron-cafe.jp/)という、思想家の東浩紀（あずま　ひろき）さんが開催しているイベントに参加し、
-東さんの考えに興味を持ったので「弱いつながり」という本を買って読んでみた。
-
-<iframe src="http://rcm-fe.amazon-adsystem.com/e/cm?lt1=_blank&bc1=000000&IS2=1&bg1=FFFFFF&fc1=000000&lc1=0000FF&t=regonns-22&o=9&p=8&l=as4&m=amazon&f=ifr&ref=ss_til&asins=4344026071" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+東さんの考えに興味を持ったので[弱いつながり](http://amzn.to/2bGcSqJ)という本を買って読んでみた。
 
 話の内容は、**今のIT社会で世界のあらゆる情報にアクセスすることができるようになった。しかし、その情報にたどり着く機会があるのか？**
 という考えで、google等の検索エンジンは私達が調べる言葉を分析して、一番求めているもの（考えが近いもの）を表示してくれるようになり。

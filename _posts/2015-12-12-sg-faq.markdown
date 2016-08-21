@@ -7,7 +7,7 @@ desc: "ソニックガーデンアドベントカレンダー2015 12日目の記
 keywords: "ソニックガーデン, アドベントカレンダー, faq, プログラマ, よくある質問"
 ---
 
-![教師が質問に答える](http://regonn.github.io/images/2015-12-12-sg-faq.jpg)
+<amp-img src="http://regonn.github.io/images/2015-12-12-sg-faq.jpg" alt="教師が質問に答える" width="670px" height="480px"></amp-img>
 
 ## FAQ
 この記事は[ソニックガーデン Advent Calendar 2015](http://www.adventar.org/calendars/855)の12日目の記事です。

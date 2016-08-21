@@ -2,93 +2,60 @@
 layout: default
 ---
 <div class="post">
-
   <header class="post-header">
-
     <h1 class="post-title">{{ page.title }}</h1>
-    <div class="social-buttons">
-
-      <div class="twitter-share-button">
-        <a href="https://twitter.com/share" class="twitter-share-button">Tweet</a>
-        <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+'://platform.twitter.com/widgets.js';fjs.parentNode.insertBefore(js,fjs);}}(document, 'script', 'twitter-wjs');</script>
-      </div>
-
-      <div class="hatena-share-button">
-        <a href="http://b.hatena.ne.jp/entry/http://regonn.github.io{{ page.url }}" class="hatena-bookmark-button" data-hatena-bookmark-title="{{ page.title }}" data-hatena-bookmark-layout="standard-balloon" data-hatena-bookmark-lang="ja" title="このエントリーをはてなブックマークに追加"><img src="https://b.st-hatena.com/images/entry-button/button-only@2x.png" alt="このエントリーをはてなブックマークに追加" width="20" height="20" style="border: none;" /></a><script type="text/javascript" src="https://b.st-hatena.com/js/bookmark_button.js" charset="utf-8" async="async"></script>
-      </div>
-
-      <div class="fb-share-button" data-href="{{ page.url }}" data-layout="button_count"></div>
-
-      <div class="g-plusone g-plusone-share-button" data-size="medium"></div>
-
-    <!-- 最後の +1 ボタン タグの後に次のタグを貼り付けてください。 -->
-    <script type="text/javascript">
-    window.___gcfg = {lang: 'ja'};
-
-    (function() {
-    var po = document.createElement('script'); po.type = 'text/javascript'; po.async = true;
-    po.src = 'https://apis.google.com/js/platform.js';
-    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(po, s);
-    })();
-    </script>
-
     <p class="post-meta">{{ page.date | date: "%b %-d, %Y" }}{% if page.author %} • {{ page.author }}{% endif %}{% if page.meta %} • {{ page.meta }}{% endif %}</p>
-    <div class="google-ad">
-      <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-      <!-- sokonoke post header -->
-      <ins class="adsbygoogle"
-        style="display:block"
-        data-ad-client="ca-pub-3341522062651672"
-        data-ad-slot="9646494745"
-        data-ad-format="auto"></ins>
-      <script>
-        (adsbygoogle = window.adsbygoogle || []).push({});
-      </script>
-    </div>
   </header>
-
   <article class="post-content">
+    <amp-ad width=320 height=100
+      type="adsense"
+      data-ad-client="ca-pub-3341522062651672"
+      data-ad-slot="2976372746">
+    </amp-ad>
+    <br>
+    <amp-social-share type="facebook"
+                    data-param-text="Hello world"
+                    data-param-href="{{site.url}}{{page.url}}"
+                    data-param-app_id="1011152812236153"></amp-social-share>
+    <amp-social-share type="twitter"></amp-social-share>
     {{ content }}
+    <amp-ad width=300 height=250
+      type="adsense"
+      data-ad-client="ca-pub-3341522062651672"
+      data-ad-slot="5929839145">
+    </amp-ad>
   </article>
-
-  <div class="google-ad">
-    <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-    <!-- sokonoke footer 2 -->
-    <ins class="adsbygoogle"
-        style="display:block"
-        data-ad-client="ca-pub-3341522062651672"
-        data-ad-slot="3460360348"
-        data-ad-format="auto"></ins>
-    <script>
-      (adsbygoogle = window.adsbygoogle || []).push({});
-    </script>
-  </div>
 
   <h3> 新米プログラマの学び記事一覧 </h3>
   <ul>
     <li>
-      <a href='http://regonn.github.io/programmer/2015/08/16/tare.html' class="else-sokonoke-articles__link">開発環境の構築に便利な秘伝のタレ持ってますか？</a>
+      <a href='https://regonn.github.io/programmer/2015/08/16/tare.html' class="else-sokonoke-articles__link">開発環境の構築に便利な秘伝のタレ持ってますか？</a>
     </li>
     <li>
-      <a href='http://regonn.github.io/programmer/2015/08/02/rsap.html' class="else-sokonoke-articles__link">一人前のプログラマが行き詰まった時に当たり前にやっているRSAPって何？</a>
+      <a href='https://regonn.github.io/programmer/2015/08/02/rsap.html' class="else-sokonoke-articles__link">一人前のプログラマが行き詰まった時に当たり前にやっているRSAPって何？</a>
     </li>
     <li>
-      <a href='http://regonn.github.io/programmer/2015/07/21/codereview.html' class="else-sokonoke-articles__link">新米プログラマがコードレビューの質を上げるために事前に確認しておきたい５つのこと</a>
+      <a href='https://regonn.github.io/programmer/2015/07/21/codereview.html' class="else-sokonoke-articles__link">新米プログラマがコードレビューの質を上げるために事前に確認しておきたい５つのこと</a>
     </li>
     <li>
-      <a href='http://regonn.github.io/programmer/2015/07/12/debug.html' class="else-sokonoke-articles__link">新米プログラマが身につけておきたいデバッグに必要な３つのこと</a>
+      <a href='https://regonn.github.io/programmer/2015/07/12/debug.html' class="else-sokonoke-articles__link">新米プログラマが身につけておきたいデバッグに必要な３つのこと</a>
     </li>
     <li>
-      <a href='http://regonn.github.io/programmer/2015/07/04/spike.html' class="else-sokonoke-articles__link">プログラミングにおいて大切な'スパイクを打つ'とは？</a>
+      <a href='https://regonn.github.io/programmer/2015/07/04/spike.html' class="else-sokonoke-articles__link">プログラミングにおいて大切な'スパイクを打つ'とは？</a>
     </li>
     <li>
-      <a href='http://regonn.github.io/programmer/2014/11/03/kpt.html' class="else-sokonoke-articles__link">同じ失敗を繰り返さないために〜振り返りを行う際に気をつけておきたい6のこと〜</a>
+      <a href='https://regonn.github.io/programmer/2014/11/03/kpt.html' class="else-sokonoke-articles__link">同じ失敗を繰り返さないために〜振り返りを行う際に気をつけておきたい6のこと〜</a>
     </li>
     <li>
-      <a href='http://regonn.github.io/programmer/2014/09/21/recognition-alignment.html' class="else-sokonoke-articles__link">認識合わせで注意したいこと(ウェブページ編)</a>
+      <a href='https://regonn.github.io/programmer/2014/09/21/recognition-alignment.html' class="else-sokonoke-articles__link">認識合わせで注意したいこと(ウェブページ編)</a>
     </li>
     <li>
-      <a href='http://regonn.github.io/programmer/2014/09/28/recognition-alignment-ticket.html' class="else-sokonoke-articles__link">認識合わせで注意したいこと(チケット管理のタスク編)</a>
+      <a href='https://regonn.github.io/programmer/2014/09/28/recognition-alignment-ticket.html' class="else-sokonoke-articles__link">認識合わせで注意したいこと(チケット管理のタスク編)</a>
     </li>
   </ul>
+  <amp-ad width=300 height=250
+    type="adsense"
+    data-ad-client="ca-pub-3341522062651672"
+    data-ad-slot="8324902344">
+  </amp-ad>
 </div>

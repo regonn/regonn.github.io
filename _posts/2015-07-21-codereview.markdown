@@ -6,7 +6,8 @@ categories: 'programmer'
 desc: "今や当たり前となっているコードレビューですが、新米プログラマがレビューを申請する前に確認しておいたほうがいいことをまとめました。"
 keywords: "プログラミング, コードレビュー, 新米プログラマ, ノウハウ"
 ---
-![PCを見ながら微笑む男性](http://regonn.github.io/images/2015-07-21-codereview.jpg)
+
+<amp-img src="https://regonn.github.io/images/2015-07-21-codereview.jpg" alt="PCを見ながら微笑む男性" width="670px" height="480px"></amp-img>
 
 ## もはや当たり前のコードレビュー
 2人以上で開発をしていて、コードの質を上げたり、お互いに成長するために、まず行われているのがコードレビューだと思います。

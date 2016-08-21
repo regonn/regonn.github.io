@@ -7,10 +7,9 @@ desc: "書籍 ゼロ・トゥ・ワン を読んで、いい本だったので�
 keywords: "書籍, 感想, 紹介, ゼロ・トゥ・ワン, 企業論"
 ---
 
-![たくさんの卵の中から一つだけヒヨコが誕生する](http://regonn.github.io/images/2014-10-13-zero-to-one.jpg)
+<amp-img src="https://regonn.github.io/images/2014-10-13-zero-to-one.jpg" alt="たくさんの卵の中から一つだけヒヨコが誕生する" width="670px" height="480px"></amp-img>
 
-<iframe src="http://rcm-fe.amazon-adsystem.com/e/cm?lt1=_blank&bc1=000000&IS2=1&bg1=FFFFFF&fc1=000000&lc1=0000FF&t=regonns-22&o=9&p=8&l=as4&m=amazon&f=ifr&ref=ss_til&asins=B00NQ3QONK" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
-「ゼロ・トゥ・ワン　君はゼロから何を生み出せるか」を読んだ。今回は感想より本の紹介に近い。
+[ゼロ・トゥ・ワン　君はゼロから何を生み出せるか](http://amzn.to/2bGdblk) を読んだ。今回は感想より本の紹介に近い。
 
 この本はペイパルの創業者であるピーター・ティールの本で、彼の母校であるスタンフォード大学での起業講義を元にして書かれている。
 講義が元になっているので1つ1つの章が明確なテーマになっていて理解しやすい。

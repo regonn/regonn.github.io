@@ -6,11 +6,11 @@ categories: 'programmer'
 desc: "freeCodeCamp Tokyo 勉強会 第17回目の開催レポート"
 keywords: "freeCodeCamp, プログラミング"
 ---
-![freeCodeCamp](https://regonn.github.io/images/2016-06-11-free-code-camp.jpg)
+<amp-img src="https://regonn.github.io/images/2016-06-11-free-code-camp.jpg" alt="freeCodeCamp" width="670px" height="480px"></amp-img>
 
 前回、今までの勉強会開催の反省記事を書きました。
 
-[オープンソースベースのプログラミング学習サービス freeCodeCamp の東京コミュニティを立ち上げて1年弱が経つので、勉強会の振り返り](http://regonn.github.io/programmer/2016/06/11/free-code-camp-tokyo.html)
+[オープンソースベースのプログラミング学習サービス freeCodeCamp の東京コミュニティを立ち上げて1年弱が経つので、勉強会の振り返り](https://regonn.github.io/programmer/2016/06/11/free-code-camp-tokyo.html)
 
 2016/06/27 おこなった freeCodeCamp Tokyo の勉強会では反省を生かして、ペアプログラミングなどを取り入れてみました。今回は、その勉強会のレポート記事です。
 
@@ -20,11 +20,12 @@ keywords: "freeCodeCamp, プログラミング"
 
 ### 動画
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/lmqqBleAKtI" frameborder="0" allowfullscreen></iframe>
+<amp-youtube
+    data-videoid="lmqqBleAKtI"
+    layout="responsive"
+    width="480" height="270"></amp-youtube>
 
-### 発表資料
-
-<iframe src="//www.slideshare.net/slideshow/embed_code/key/l3hXivEi901xrj" width="595" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen> </iframe>
+[発表スライドリンク](http://www.slideshare.net/kentatanoue1/freecodecamptokyomeetup-17)
 
 ## 所感
 

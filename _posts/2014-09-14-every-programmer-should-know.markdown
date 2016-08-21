@@ -7,9 +7,7 @@ desc: "書籍 プログラマが知るべき97のこと を読んで 大事だ�
 keywords: "プログラマ, プログラミング, Less is more, プロ, 感想, 書籍"
 ---
 
-<iframe src="http://rcm-fe.amazon-adsystem.com/e/cm?lt1=_blank&bc1=000000&IS2=1&bg1=FFFFFF&fc1=000000&lc1=0000FF&t=regonns-22&o=9&p=8&l=as4&m=amazon&f=ifr&ref=ss_til&asins=4873114799" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
-
-プログラマが知るべき97のことを読みました。
+[プログラマが知るべき97](http://amzn.to/2b7livf)のことを読みました。
 
 **一通り読んで内容を覚えている　＝　大事なこと**
 

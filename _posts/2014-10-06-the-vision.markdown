@@ -7,11 +7,9 @@ desc: "書籍 ザ・ビジョン を読んで、心に残った3つの事につ�
 keywords: "本, 感想, ザ・ビジョン, ビジョン, 会社"
 ---
 
-![](http://regonn.github.io/images/2014-10-06-the-vision.jpg)
+<amp-img src="https://regonn.github.io/images/2014-10-06-the-vision.jpg" alt="freeCodeCamp" width="670px" height="480px"></amp-img>
 
-<iframe src="http://rcm-fe.amazon-adsystem.com/e/cm?lt1=_blank&bc1=000000&IS2=1&bg1=FFFFFF&fc1=000000&lc1=0000FF&t=regonns-22&o=9&p=8&l=as4&m=amazon&f=ifr&ref=ss_til&asins=4478732701" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
-
-「ザ・ビジョン 進むべき道は見えているか」を読みました。この本は、経営や個人の目標を作る過程で大切な「ビジョン」について、
+[]ザ・ビジョン 進むべき道は見えているか](http://amzn.to/2b9umKp) を読みました。この本は、経営や個人の目標を作る過程で大切な「ビジョン」について、
 物語を通して分かりやすく説明してくれます。本を読んでいて面白いなと思った所に、
 栞を挟んでいったら最終的に3箇所に挟んであったので、何故そこが面白いと感じたのか考えながら書いていこうと思います。
 
