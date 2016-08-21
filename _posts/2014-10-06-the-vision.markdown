@@ -7,7 +7,7 @@ desc: "書籍 ザ・ビジョン を読んで、心に残った3つの事につ�
 keywords: "本, 感想, ザ・ビジョン, ビジョン, 会社"
 ---
 
-<amp-img src="https://regonn.github.io/images/2014-10-06-the-vision.jpg" alt="freeCodeCamp" width="670px" height="480px"></amp-img>
+<amp-img src="https://regonn.github.io/images/2014-10-06-the-vision.jpg" alt="freeCodeCamp" width="670px" height="480px" layout="responsive" ></amp-img>
 
 []ザ・ビジョン 進むべき道は見えているか](http://amzn.to/2b9umKp) を読みました。この本は、経営や個人の目標を作る過程で大切な「ビジョン」について、
 物語を通して分かりやすく説明してくれます。本を読んでいて面白いなと思った所に、

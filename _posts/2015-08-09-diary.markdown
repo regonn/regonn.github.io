@@ -7,7 +7,7 @@ desc: "最近は地方で働くリモートワークの考え方が広まって�
 keywords: "リモートワーク, 日報, 日記, 働き方, 株式会社ソニックガーデン, コミュニケーション"
 ---
 
-<amp-img src="https://regonn.github.io/images/2015-08-09-diary.jpg" alt="日記を書く" width="670px" height="480px"></amp-img>
+<amp-img src="https://regonn.github.io/images/2015-08-09-diary.jpg" alt="日記を書く" width="670px" height="480px" layout="responsive" ></amp-img>
 
 ## リモートワークには日記システム
 最近は地方で働くリモートワークの考え方が広まってきましたが、
@@ -23,7 +23,7 @@ keywords: "リモートワーク, 日報, 日記, 働き方, 株式会社ソニ�
 まず、日報と日記って何が違うのかが曖昧だと説明しにくいので、最初に私が思っている日報と日記の違いを説明します。
 ベン図にしてみました、どんな内容が日報と日記に含まれているのかを書いています。
 
-<amp-img src="http://regonn.github.io/images/2015-08-09-diary.png" alt="日報と日記の違いのベン図" width="670px" height="480px"></amp-img>
+<amp-img src="http://regonn.github.io/images/2015-08-09-diary.png" alt="日報と日記の違いのベン図" width="670px" height="480px" layout="responsive" ></amp-img>
 
 日報は日記の中の仕事の一部という位置づけです。
 なので、**日記にしたことで、今まで日報で書いていた内容がなくなるということは無い** と考えています。

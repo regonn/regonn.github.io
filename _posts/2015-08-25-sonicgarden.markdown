@@ -7,7 +7,7 @@ desc: "ベンチャー企業に新卒で入社した2年目の私が、ソニッ
 keywords: "ベンチャー, 新卒, 就活, IT企業, リモートワーク, プログラマ, ソニックガーデン"
 ---
 
-<amp-img src="https://regonn.github.io/images/2015-08-25-sonicgarden.jpg" alt="海でプログラミング" width="670px" height="480px"></amp-img>
+<amp-img src="https://regonn.github.io/images/2015-08-25-sonicgarden.jpg" alt="海でプログラミング" width="670px" height="480px" layout="responsive" ></amp-img>
 
 ## 就活中の皆様へ
 最近、このブログのアクセス解析をしていると「ベンチャー　新卒」というキーワードで、

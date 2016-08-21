@@ -7,7 +7,7 @@ desc: "書籍 ゼロ・トゥ・ワン を読んで、いい本だったので�
 keywords: "書籍, 感想, 紹介, ゼロ・トゥ・ワン, 企業論"
 ---
 
-<amp-img src="https://regonn.github.io/images/2014-10-13-zero-to-one.jpg" alt="たくさんの卵の中から一つだけヒヨコが誕生する" width="670px" height="480px"></amp-img>
+<amp-img src="https://regonn.github.io/images/2014-10-13-zero-to-one.jpg" alt="たくさんの卵の中から一つだけヒヨコが誕生する" width="670px" height="480px" layout="responsive" ></amp-img>
 
 [ゼロ・トゥ・ワン　君はゼロから何を生み出せるか](http://amzn.to/2bGdblk) を読んだ。今回は感想より本の紹介に近い。
 

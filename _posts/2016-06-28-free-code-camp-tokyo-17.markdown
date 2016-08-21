@@ -6,7 +6,7 @@ categories: 'programmer'
 desc: "freeCodeCamp Tokyo 勉強会 第17回目の開催レポート"
 keywords: "freeCodeCamp, プログラミング"
 ---
-<amp-img src="https://regonn.github.io/images/2016-06-11-free-code-camp.jpg" alt="freeCodeCamp" width="670px" height="480px"></amp-img>
+<amp-img src="https://regonn.github.io/images/2016-06-11-free-code-camp.jpg" alt="freeCodeCamp" width="670px" height="480px" layout="responsive" ></amp-img>
 
 前回、今までの勉強会開催の反省記事を書きました。
 

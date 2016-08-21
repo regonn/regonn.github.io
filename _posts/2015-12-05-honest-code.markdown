@@ -7,7 +7,7 @@ desc: "ソニックガーデンアドベントカレンダー2015 5日目の記�
 keywords: "ソニックガーデン, アドベントカレンダー, 素直なコード, プログラミング"
 ---
 
-<amp-img src="https://regonn.github.io/images/2015-12-05-honest-code.jpg" alt="クリスマス" width="670px" height="480px"></amp-img>
+<amp-img src="https://regonn.github.io/images/2015-12-05-honest-code.jpg" alt="クリスマス" width="670px" height="480px" layout="responsive" ></amp-img>
 
 ## 素直なコード？
 
