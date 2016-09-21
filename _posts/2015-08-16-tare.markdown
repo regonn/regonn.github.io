@@ -7,7 +7,7 @@ desc: "プログラマなら、自分の環境構築に手間取らないよう�
 keywords: "プログラマ, 初心者, 環境構築, 秘伝のタレ"
 ---
 
-<amp-img src="http://regonn.github.io/images/2015-08-16-tare.jpg" alt="タレの付いた焼き鳥" width="670px" height="480px" layout="responsive" ></amp-img>
+<amp-img src="https://blog.regonn.tokyo/images/2015-08-16-tare.jpg" alt="タレの付いた焼き鳥" width="670px" height="480px" layout="responsive" ></amp-img>
 
 ## 綺麗な開発環境（美味しいタレ）
 プログラミングを行う前に必要なのが、開発環境構築です。

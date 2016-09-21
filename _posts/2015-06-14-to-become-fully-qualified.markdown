@@ -7,13 +7,13 @@ desc: "ベンチャー企業でどうなれば新卒が一人前と呼ばれる�
 keywords: "ベンチャー, 新卒, 株式会社ソニックガーデン, 一人前, 成長, 弟子"
 ---
 
-<amp-img src="https://regonn.github.io/images/2015-06-14-to-become-fully-qualified.jpg" alt="職人技術" width="670px" height="480px" layout="responsive" ></amp-img>
+<amp-img src="https://blog.regonn.tokyo/images/2015-06-14-to-become-fully-qualified.jpg" alt="職人技術" width="670px" height="480px" layout="responsive" ></amp-img>
 
 ## 最初に
 このブログのアクセス解析をしていると、「新卒、ベンチャー」等の就活の内容を期待してこの記事を見に来る人が多くいるみたいです。
 しかし、期待されている就活の内容とは少しズレてしまっているので、就活生向けに記事を書きました。よろしければこちらも読んでみてください。
 
-[就活中の皆様へ、ベンチャー企業のイメージが変わるかもしれないソニックガーデンを紹介します。](http://regonn.github.io/work-style/2015/08/27/sonicgarden.html)
+[就活中の皆様へ、ベンチャー企業のイメージが変わるかもしれないソニックガーデンを紹介します。](https://blog.regonn.tokyo/work-style/2015/08/27/sonicgarden.html)
 
 ## 一人前になるとは？
 私が勤めているソニックガーデンは、ベンチャー企業ですが、中途採用だけでなく新卒も募集していて私は新卒第一号ということでジョインしました。
@@ -25,7 +25,7 @@ keywords: "ベンチャー, 新卒, 株式会社ソニックガーデン, 一人
 
 今まで私は一人前になるということは次のようなことだと思ってました。
 
-<amp-img src="https://regonn.github.io/images/2015-06-14-to-become-fully-qualified1.png" alt="いままで、思っていた一人前になるというイメージ図" width="670px" height="480px" layout="responsive" ></amp-img>
+<amp-img src="https://blog.regonn.tokyo/images/2015-06-14-to-become-fully-qualified1.png" alt="いままで、思っていた一人前になるというイメージ図" width="670px" height="480px" layout="responsive" ></amp-img>
 
 試験であったり、何かの基準であったりを達成することで、
 師匠に認められ、一人前になり色々任されることが増えて、「◯◯の役職になったから予算を多く扱える」
@@ -67,7 +67,7 @@ keywords: "ベンチャー, 新卒, 株式会社ソニックガーデン, 一人
 実際は逆で **できることを増やす⇒一人前** が成り立ちます。
 
 
-<amp-img src="https://regonn.github.io/images/2015-06-14-to-become-fully-qualified2.png" alt="気がつけば一人前になっていたというイメージ図" width="670px" height="480px" layout="responsive" ></amp-img>
+<amp-img src="https://blog.regonn.tokyo/images/2015-06-14-to-become-fully-qualified2.png" alt="気がつけば一人前になっていたというイメージ図" width="670px" height="480px" layout="responsive" ></amp-img>
 
 つまり、 **弟子と師匠という線引をせずにやってみる・参加してみて、できることを増やす** ことが
 一人前になるために必要な道なのだとわかりました。

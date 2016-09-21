@@ -7,7 +7,7 @@ desc: "最近は地方で働くリモートワークの考え方が広まって�
 keywords: "リモートワーク, 日報, 日記, 働き方, 株式会社ソニックガーデン, コミュニケーション"
 ---
 
-<amp-img src="https://regonn.github.io/images/2015-08-09-diary.jpg" alt="日記を書く" width="670px" height="480px" layout="responsive" ></amp-img>
+<amp-img src="https://blog.regonn.tokyo/images/2015-08-09-diary.jpg" alt="日記を書く" width="670px" height="480px" layout="responsive" ></amp-img>
 
 ## リモートワークには日記システム
 最近は地方で働くリモートワークの考え方が広まってきましたが、
@@ -23,7 +23,7 @@ keywords: "リモートワーク, 日報, 日記, 働き方, 株式会社ソニ�
 まず、日報と日記って何が違うのかが曖昧だと説明しにくいので、最初に私が思っている日報と日記の違いを説明します。
 ベン図にしてみました、どんな内容が日報と日記に含まれているのかを書いています。
 
-<amp-img src="http://regonn.github.io/images/2015-08-09-diary.png" alt="日報と日記の違いのベン図" width="670px" height="480px" layout="responsive" ></amp-img>
+<amp-img src="https://blog.regonn.tokyo/images/2015-08-09-diary.png" alt="日報と日記の違いのベン図" width="670px" height="480px" layout="responsive" ></amp-img>
 
 日報は日記の中の仕事の一部という位置づけです。
 なので、**日記にしたことで、今まで日報で書いていた内容がなくなるということは無い** と考えています。
@@ -63,7 +63,7 @@ keywords: "リモートワーク, 日報, 日記, 働き方, 株式会社ソニ�
 「ザ・ビジョン」という本で、CEOが毎朝全社員に向けて、メールを送ることで社員のビジョンを同じ方向に向けていく話がありますが、
 それと似ているかもしれません。
 
-<iframe src="http://rcm-fe.amazon-adsystem.com/e/cm?lt1=_blank&bc1=000000&IS2=1&bg1=FFFFFF&fc1=000000&lc1=0000FF&t=regonns-22&o=9&p=8&l=as4&m=amazon&f=ifr&ref=ss_til&asins=4478732701" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<iframe src="https://rcm-fe.amazon-adsystem.com/e/cm?lt1=_blank&bc1=000000&IS2=1&bg1=FFFFFF&fc1=000000&lc1=0000FF&t=regonns-22&o=9&p=8&l=as4&m=amazon&f=ifr&ref=ss_til&asins=4478732701" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
 
 ## 日記で仕事のスピードも早くなる
 仕事の効率化でもプラスになっていて。例えば、
@@ -94,4 +94,4 @@ keywords: "リモートワーク, 日報, 日記, 働き方, 株式会社ソニ�
 どんどん生まれてくると働き方が変わって、働きやすい社会になるんじゃないかなと思ってます。
 
 リモートワークのメリットなどについては、書籍の「強いチームはオフィスを捨てる」が読みやすくてオススメです。
-<iframe src="http://rcm-fe.amazon-adsystem.com/e/cm?lt1=_blank&bc1=000000&IS2=1&bg1=FFFFFF&fc1=000000&lc1=0000FF&t=regonns-22&o=9&p=8&l=as4&m=amazon&f=ifr&ref=ss_til&asins=4152094338" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>
+<iframe src="https://rcm-fe.amazon-adsystem.com/e/cm?lt1=_blank&bc1=000000&IS2=1&bg1=FFFFFF&fc1=000000&lc1=0000FF&t=regonns-22&o=9&p=8&l=as4&m=amazon&f=ifr&ref=ss_til&asins=4152094338" style="width:120px;height:240px;" scrolling="no" marginwidth="0" marginheight="0" frameborder="0"></iframe>

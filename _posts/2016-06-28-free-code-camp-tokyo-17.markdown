@@ -6,11 +6,11 @@ categories: 'programmer'
 desc: "freeCodeCamp Tokyo 勉強会 第17回目の開催レポート"
 keywords: "freeCodeCamp, プログラミング"
 ---
-<amp-img src="https://regonn.github.io/images/2016-06-11-free-code-camp.jpg" alt="freeCodeCamp" width="670px" height="480px" layout="responsive" ></amp-img>
+<amp-img src="https://blog.regonn.tokyo/images/2016-06-11-free-code-camp.jpg" alt="freeCodeCamp" width="670px" height="480px" layout="responsive" ></amp-img>
 
 前回、今までの勉強会開催の反省記事を書きました。
 
-[オープンソースベースのプログラミング学習サービス freeCodeCamp の東京コミュニティを立ち上げて1年弱が経つので、勉強会の振り返り](https://regonn.github.io/programmer/2016/06/11/free-code-camp-tokyo.html)
+[オープンソースベースのプログラミング学習サービス freeCodeCamp の東京コミュニティを立ち上げて1年弱が経つので、勉強会の振り返り](https://blog.regonn.tokyo/programmer/2016/06/11/free-code-camp-tokyo.html)
 
 2016/06/27 おこなった freeCodeCamp Tokyo の勉強会では反省を生かして、ペアプログラミングなどを取り入れてみました。今回は、その勉強会のレポート記事です。
 

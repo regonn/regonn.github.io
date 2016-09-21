@@ -7,7 +7,7 @@ desc: "振り返りをする際に気をつけておきたいことをまとめ�
 keywords: "振り返り, KPT, プログラマ, ワークレビュー"
 ---
 
-<amp-img src="https://regonn.github.io/images/2014-11-03-kpt.jpg" alt="ホワイトボードをすぐ消される男性" width="670px" height="480px" layout="responsive" ></amp-img>
+<amp-img src="https://blog.regonn.tokyo/images/2014-11-03-kpt.jpg" alt="ホワイトボードをすぐ消される男性" width="670px" height="480px" layout="responsive" ></amp-img>
 
 私が働いている株式会社ソニックガーデンでは、弟子制度というのも取り入れていて、
 私は現在弟子で修行中の身です（参考：[「修行」「弟子」「関門」「脱落」の謎を解け！　精鋭部隊が集まる採用の秘密 - SonicGarden 株式会社ソニックガーデン](http://www.sonicgarden.jp/216))

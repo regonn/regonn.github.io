@@ -7,7 +7,7 @@ desc: "プログラミングにおいて大事な スパイクを打つ とい�
 keywords: "ライブ設計, スパイク, アジャイル, タスク, プログラミング"
 ---
 
-<amp-img src="https://regonn.github.io/images/2015-07-04-spike.png" alt="ロッククライミング" width="670px" height="480px" layout="responsive" ></amp-img>
+<amp-img src="https://blog.regonn.tokyo/images/2015-07-04-spike.png" alt="ロッククライミング" width="670px" height="480px" layout="responsive" ></amp-img>
 
 ## 求められるライブ設計力！
 
@@ -49,7 +49,7 @@ keywords: "ライブ設計, スパイク, アジャイル, タスク, プログ�
 
 スパイクを打つ際の流れを図にしてみました。それぞれを順に見ていきます。
 
-<amp-img src="https://regonn.github.io/images/2015-07-04-spike1.png" alt="スパイクを打つ流れ" width="670px" height="480px" layout="responsive" ></amp-img>
+<amp-img src="https://blog.regonn.tokyo/images/2015-07-04-spike1.png" alt="スパイクを打つ流れ" width="670px" height="480px" layout="responsive" ></amp-img>
 
 ### (1)タスクのゴールを決める
 最初にタスクのゴールを決めます。これは、以前の記事

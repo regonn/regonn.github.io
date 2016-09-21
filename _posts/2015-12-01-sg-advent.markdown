@@ -7,7 +7,7 @@ desc: "ソニックガーデンで2015年版アドベントカレンダーを作
 keywords: "ソニックガーデン, アドベントカレンダー, ワークスタイル"
 ---
 
-<amp-img src="https://regonn.github.io/images/2015-12-01-sg-advent.jpg" alt="クリスマス" width="670px" height="480px" layout="responsive" ></amp-img>
+<amp-img src="https://blog.regonn.tokyo/images/2015-12-01-sg-advent.jpg" alt="クリスマス" width="670px" height="480px" layout="responsive" ></amp-img>
 
 ## ソニックガーデンAdvent Calendar 2015
 

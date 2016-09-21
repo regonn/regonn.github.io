@@ -7,7 +7,7 @@ desc: "ベンチャー企業に新卒で入社した2年目の私が、ソニッ
 keywords: "ベンチャー, 新卒, 就活, IT企業, リモートワーク, プログラマ, ソニックガーデン"
 ---
 
-<amp-img src="https://regonn.github.io/images/2015-08-25-sonicgarden.jpg" alt="海でプログラミング" width="670px" height="480px" layout="responsive" ></amp-img>
+<amp-img src="https://blog.regonn.tokyo/images/2015-08-25-sonicgarden.jpg" alt="海でプログラミング" width="670px" height="480px" layout="responsive" ></amp-img>
 
 ## 就活中の皆様へ
 最近、このブログのアクセス解析をしていると「ベンチャー　新卒」というキーワードで、
@@ -34,7 +34,7 @@ ITでベンチャー企業と聞くと、**バンバン資金調達を繰り返�
 
 私がソニックガーデンを知った経緯等は、この記事で書いてあります。
 
-[株式会社ソニックガーデンに入社しました](https://regonn.github.io/programmer/2014/04/09/sonic-garden.html)
+[株式会社ソニックガーデンに入社しました](https://blog.regonn.tokyo/programmer/2014/04/09/sonic-garden.html)
 
 ## 急成長ではなく、持続可能な企業を目指す
 ソニックガーデンの現在（2015/08/27）の社員数は12名です。私が入社してから約1年半が経過しましたが、3人（私含めて）しか入社していません。
@@ -77,7 +77,7 @@ ITでベンチャー企業と聞くと、**バンバン資金調達を繰り返�
 
 そのため、自分たちでコミュニケーション問題を解決するために、
 リモートワーク向けのチャットシステム[Remotty](https://www.remotty.net/)や、
-皆が普段なんの業務をしているのか知るための日報システム（[ブログ記事：リモートワークにも応用可能なチームのコミュニケーションを加速させる日記システム](https://regonn.github.io/work-style/2015/08/09/diary.html)）等を開発しています。
+皆が普段なんの業務をしているのか知るための日報システム（[ブログ記事：リモートワークにも応用可能なチームのコミュニケーションを加速させる日記システム](https://blog.regonn.tokyo/work-style/2015/08/09/diary.html)）等を開発しています。
 
 ## 10人ぐらい規模なのに新卒を採用している
 これも、珍しいと思います。ベンチャー企業は中途をメインで募集をします。

@@ -19,7 +19,7 @@ keywords: "タスク管理, 認識合わせ, ウェブページ, 質問, 認識�
 **物理的距離** と **信頼度** による場合分けをしてみました。どの状況でも大事な事は、
 **なるべく相手の承認を得るまでの自分の作業量を少なくする（最短経路を通る）事** です。
 
-<amp-img src="https://regonn.github.io/images/2014-09-21-recognition-alignment1.jpg" alt="距離と信頼度を軸にして、確認する際の場合分け" width="670px" height="480px" layout="responsive" ></amp-img>
+<amp-img src="https://blog.regonn.tokyo/images/2014-09-21-recognition-alignment1.jpg" alt="距離と信頼度を軸にして、確認する際の場合分け" width="670px" height="480px" layout="responsive" ></amp-img>
 
 ### 1.1信頼度が低い（初めてのお客さん）・距離が遠い（ウェブ上でのみ対応）の場合
 完成図をスクリーンショットで作成する。注意したいのは、
@@ -49,7 +49,7 @@ Before・Afterの画面を用意するとわかりやすいですが、さらに
 Evernoteの[Skitch](https://evernote.com/intl/jp/skitch/)を使うと、
 スクリーンショットで矢印や四角で囲むことができるので目立たせやすいです。
 
-<amp-img src="https://regonn.github.io/images/2014-09-21-recognition-alignment2.jpg" alt="ウェブページのデザインの変更を確認する場合" width="670px" height="480px" layout="responsive" ></amp-img>
+<amp-img src="https://blog.regonn.tokyo/images/2014-09-21-recognition-alignment2.jpg" alt="ウェブページのデザインの変更を確認する場合" width="670px" height="480px" layout="responsive" ></amp-img>
 
 ### 2.2相手への質問をひとつの文にまとめようとしない
 例えば

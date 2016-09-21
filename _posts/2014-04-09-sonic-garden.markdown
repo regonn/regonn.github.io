@@ -35,4 +35,4 @@ RealOnePlayerの開発者で日本語がペラペラなRubyプログラマなど
 着実に成長していくことで、社会と会社に貢献していくような人材になっていきたいです。
 
 倉貫さんのブログで入社式の社長訓話が書かれています
-[新入社員へのメッセージ 〜 あなたの未来を広げる３つの約束 | Social Change!](http://kuranuki.sonicgarden.jp/2014/04/%e6%96%b0%e5%85%a5%e7%a4%be%e5%93%a1%e3%81%b8%e3%81%ae%e3%83%a1%e3%83%83%e3%82%bb%e3%83%bc%e3%82%b8.html)
+[新入社員へのメッセージ 〜 あなたの未来を広げる３つの約束 | Social Change!](https://kuranuki.sonicgarden.jp/2014/04/%e6%96%b0%e5%85%a5%e7%a4%be%e5%93%a1%e3%81%b8%e3%81%ae%e3%83%a1%e3%83%83%e3%82%bb%e3%83%bc%e3%82%b8.html)
