@@ -3,7 +3,7 @@ title: そこのけ そこのけ ゆとり が通る
 email: regonn@sonicgarden.jp
 description: "渋谷のゆとりプログラマのブログ"
 baseurl: "" # the subpath of your site, e.g. /blog/
-url: "https://regonn.github.io" # the base hostname & protocol for your site
+url: "https://blog.regonn.tokyo" # the base hostname & protocol for your site
 github_username:  regonn
 twitter_username: regonn_tk
 paginate: 4
