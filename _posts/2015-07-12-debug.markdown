@@ -5,6 +5,7 @@ date:   2015-07-12 13:48:05
 categories: 'programmer'
 desc: "プログラミングをやっていると、必ず出くわすデバッグ作業について、注意を受けた3つのことについて書いています。"
 keywords: "プログラミング, デバッグ, 新米プログラマ, ノウハウ, 効率"
+image: "https://blog.regonn.tokyo/images/2015-07-12-debug.jpg"
 ---
 
 <amp-img src="https://blog.regonn.tokyo/images/2015-07-12-debug.jpg" alt="PCを覗き込む男性" width="670px" height="480px" layout="responsive" ></amp-img>

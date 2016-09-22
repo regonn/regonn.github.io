@@ -5,6 +5,7 @@ date:   2015-07-21 08:00:00
 categories: 'programmer'
 desc: "今や当たり前となっているコードレビューですが、新米プログラマがレビューを申請する前に確認しておいたほうがいいことをまとめました。"
 keywords: "プログラミング, コードレビュー, 新米プログラマ, ノウハウ"
+image: "https://blog.regonn.tokyo/images/2015-07-21-codereview.jpg"
 ---
 
 <amp-img src="https://blog.regonn.tokyo/images/2015-07-21-codereview.jpg" alt="PCを見ながら微笑む男性" width="670px" height="480px" layout="responsive" ></amp-img>

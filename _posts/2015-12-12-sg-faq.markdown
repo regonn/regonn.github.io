@@ -5,6 +5,7 @@ date:   2015-12-12 00:00:00
 categories: 'work-style'
 desc: "ソニックガーデンアドベントカレンダー2015 12日目の記事。ソニックガーデンのプログラマがよく聞かれることに回答してみました。"
 keywords: "ソニックガーデン, アドベントカレンダー, faq, プログラマ, よくある質問"
+image: "https://blog.regonn.tokyo/images/2015-12-12-sg-faq.jpg"
 ---
 
 <amp-img src="https://blog.regonn.tokyo/images/2015-12-12-sg-faq.jpg" alt="教師が質問に答える" width="670px" height="480px" layout="responsive" ></amp-img>

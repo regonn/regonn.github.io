@@ -5,6 +5,7 @@ date:   2015-12-01 08:00:00
 categories: 'work-style'
 desc: "ソニックガーデンで2015年版アドベントカレンダーを作ることになったので早速1日目の記事を書いてみました。今回はこのカレンダーのチュートリアル的記事です。"
 keywords: "ソニックガーデン, アドベントカレンダー, ワークスタイル"
+image: "https://blog.regonn.tokyo/images/2015-12-01-sg-advent.jpg"
 ---
 
 <amp-img src="https://blog.regonn.tokyo/images/2015-12-01-sg-advent.jpg" alt="クリスマス" width="670px" height="480px" layout="responsive" ></amp-img>

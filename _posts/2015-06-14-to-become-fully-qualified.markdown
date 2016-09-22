@@ -5,6 +5,7 @@ date:   2015-6-14 13:48:05
 categories: 'programmer'
 desc: "ベンチャー企業でどうなれば新卒が一人前と呼ばれるようになるのかについて書いています。"
 keywords: "ベンチャー, 新卒, 株式会社ソニックガーデン, 一人前, 成長, 弟子"
+image: "https://blog.regonn.tokyo/images/2015-06-14-to-become-fully-qualified.jpg"
 ---
 
 <amp-img src="https://blog.regonn.tokyo/images/2015-06-14-to-become-fully-qualified.jpg" alt="職人技術" width="670px" height="480px" layout="responsive" ></amp-img>

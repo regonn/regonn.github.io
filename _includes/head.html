@@ -16,6 +16,25 @@
   <meta name="keywords" content="ゆとり, プログラマ, 株式会社ソニックガーデン, ベンチャー, 新卒, 弟子, 一人前, 修行" />
   {% endif %}
 
+  <!-- for og -->
+  <meta property="og:type" content="{% if page.title == site.title %}{% capture page_type %}website{% endcapture %}{% else %}{% capture page_type %}article{% endcapture %}{% endif %}{{ page_type }}" />
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
+  <meta property="og:description" content="{%if page.desc %} {{ page.desc }} {% else %} 渋谷のゆとりプログラマのブログです。日々の会社や本での学びを書いています。 {% endif %}"/>
+  <meta property="og:site_name" content="{{ site.title }}" />
+  <meta property="og:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}" />
+  <meta property="og:image" content="{{ page.image }}" />
+  <meta property="article:published_time" content="{{ page.date }}" />
+  <meta property="article:author" content="https://www.facebook.com/regonn" />
+  <meta property="fb:app_id" content="1011152812236153" />
+
+  <!-- for twitter card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@regonn_tk">
+  <meta name="twitter:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}">
+  <meta name="twitter:url" content="{{ site.url }}{{ page.url }}">
+  <meta name="twitter:description" content="{%if page.desc %} {{ page.desc }} {% else %} 渋谷のゆとりプログラマのブログです。日々の会社や本での学びを書いています。 {% endif %}">
+  <meta name="twitter:image" content="{{ page.image }}">
+
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ "/feed.xml" | prepend: site.baseurl | prepend: site.url }}" />
   <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico?">
   <!-- for amp -->

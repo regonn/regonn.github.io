@@ -5,6 +5,7 @@ date: "2016-06-28 08:34:01 +0900"
 categories: 'programmer'
 desc: "freeCodeCamp Tokyo 勉強会 第17回目の開催レポート"
 keywords: "freeCodeCamp, プログラミング"
+image: "https://blog.regonn.tokyo/images/2016-06-11-free-code-camp.jpg"
 ---
 <amp-img src="https://blog.regonn.tokyo/images/2016-06-11-free-code-camp.jpg" alt="freeCodeCamp" width="670px" height="480px" layout="responsive" ></amp-img>
 

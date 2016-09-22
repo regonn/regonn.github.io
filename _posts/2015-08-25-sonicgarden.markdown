@@ -5,6 +5,7 @@ date:   2015-08-27 08:00:00
 categories: 'work-style'
 desc: "ベンチャー企業に新卒で入社した2年目の私が、ソニックガーデンという他のベンチャー企業とは違ったスタンスでビジネスをしている企業を紹介します。就活の参考になればなによりです。"
 keywords: "ベンチャー, 新卒, 就活, IT企業, リモートワーク, プログラマ, ソニックガーデン"
+image: "https://blog.regonn.tokyo/images/2015-08-25-sonicgarden.jpg"
 ---
 
 <amp-img src="https://blog.regonn.tokyo/images/2015-08-25-sonicgarden.jpg" alt="海でプログラミング" width="670px" height="480px" layout="responsive" ></amp-img>

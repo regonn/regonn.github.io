@@ -5,6 +5,7 @@ date:   2015-08-16 08:00:00
 categories: 'programmer'
 desc: "プログラマなら、自分の環境構築に手間取らないように秘伝のタレを持ってますよね。まだなら自作のタレを作ってみましょう"
 keywords: "プログラマ, 初心者, 環境構築, 秘伝のタレ"
+image: "https://blog.regonn.tokyo/images/2015-08-16-tare.jpg"
 ---
 
 <amp-img src="https://blog.regonn.tokyo/images/2015-08-16-tare.jpg" alt="タレの付いた焼き鳥" width="670px" height="480px" layout="responsive" ></amp-img>

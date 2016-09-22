@@ -5,6 +5,7 @@ date: "2016-06-11 19:21:13 +0900"
 categories: 'programmer'
 desc: "freeCodeCampの東京コミュニティを立ち上げて、勉強会などを開催して1年弱が経ち今後考えていること。"
 keywords: "プログラミング,freeCodeCamp,勉強会運営"
+image: "https://blog.regonn.tokyo/images/2016-06-11-free-code-camp.jpg"
 ---
 <amp-img src="https://blog.regonn.tokyo/images/2016-06-11-free-code-camp.jpg" alt="freeCodeCamp" width="670px" height="480px" layout="responsive" ></amp-img>
 

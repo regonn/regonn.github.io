@@ -5,6 +5,7 @@ date:   2015-08-09 08:00:00
 categories: 'work-style'
 desc: "最近は地方で働くリモートワークの考え方が広まってきましたが、問題の一つにコミュニケーションが取りづらいというものがあります。その、解決法の一つとして日報ではなく日記を書くということについて書いています。"
 keywords: "リモートワーク, 日報, 日記, 働き方, 株式会社ソニックガーデン, コミュニケーション"
+image: "https://blog.regonn.tokyo/images/2015-08-09-diary.jpg"
 ---
 
 <amp-img src="https://blog.regonn.tokyo/images/2015-08-09-diary.jpg" alt="日記を書く" width="670px" height="480px" layout="responsive" ></amp-img>

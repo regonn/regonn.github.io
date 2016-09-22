@@ -5,6 +5,7 @@ date:   2015-7-4 13:48:05
 categories: 'programmer'
 desc: "プログラミングにおいて大事な スパイクを打つ という作業について書きました。"
 keywords: "ライブ設計, スパイク, アジャイル, タスク, プログラミング"
+image: "https://blog.regonn.tokyo/images/2015-07-04-spike.png"
 ---
 
 <amp-img src="https://blog.regonn.tokyo/images/2015-07-04-spike.png" alt="ロッククライミング" width="670px" height="480px" layout="responsive" ></amp-img>

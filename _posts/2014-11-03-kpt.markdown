@@ -5,6 +5,7 @@ date:   2014-11-03 13:48:05
 categories: 'programmer'
 desc: "振り返りをする際に気をつけておきたいことをまとめました。タスクが時間内に終わらなかったという振り返り例から徐々に問題を切り分けて、本質を考えていきます"
 keywords: "振り返り, KPT, プログラマ, ワークレビュー"
+image: "https://blog.regonn.tokyo/images/2014-11-03-kpt.jpg"
 ---
 
 <amp-img src="https://blog.regonn.tokyo/images/2014-11-03-kpt.jpg" alt="ホワイトボードをすぐ消される男性" width="670px" height="480px" layout="responsive" ></amp-img>

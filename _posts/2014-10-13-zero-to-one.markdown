@@ -5,6 +5,7 @@ date:   2014-10-13 13:48:05
 categories: 'book'
 desc: "書籍 ゼロ・トゥ・ワン を読んで、いい本だったので紹介しています。"
 keywords: "書籍, 感想, 紹介, ゼロ・トゥ・ワン, 企業論"
+image: "https://blog.regonn.tokyo/images/2014-10-13-zero-to-one.jpg"
 ---
 
 <amp-img src="https://blog.regonn.tokyo/images/2014-10-13-zero-to-one.jpg" alt="たくさんの卵の中から一つだけヒヨコが誕生する" width="670px" height="480px" layout="responsive" ></amp-img>

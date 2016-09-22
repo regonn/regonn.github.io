@@ -5,6 +5,7 @@ date:   2015-12-05 08:00:00
 categories: 'programmer'
 desc: "ソニックガーデンアドベントカレンダー2015 5日目の記事。以前 島根で行われた松江Ruby会議06でコードを書いて「素直なコードですね」と言われたので、そのことについて"
 keywords: "ソニックガーデン, アドベントカレンダー, 素直なコード, プログラミング"
+image: "https://blog.regonn.tokyo/images/2015-12-05-honest-code.jpg"
 ---
 
 <amp-img src="https://blog.regonn.tokyo/images/2015-12-05-honest-code.jpg" alt="クリスマス" width="670px" height="480px" layout="responsive" ></amp-img>

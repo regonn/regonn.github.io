@@ -5,6 +5,7 @@ date: "2016-09-21 21:00:00 +0900"
 categories: 'programmer'
 desc: "半年間バターコーヒーを含めた完全無欠ダイエットをやってみての感想や健康診断の結果等"
 keywords: "ダイエット, 完全無欠コーヒー, プログラマ"
+image: "https://blog.regonn.tokyo/images/2016-09-21-coffee.jpg"
 ---
 <amp-img src="https://blog.regonn.tokyo/images/2016-09-21-coffee.jpg" alt="バターコーヒー" width="670px" height="480px" layout="responsive" ></amp-img>
 

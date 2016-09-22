@@ -5,6 +5,7 @@ date:   2014-10-06 13:48:05
 categories: 'book'
 desc: "書籍 ザ・ビジョン を読んで、心に残った3つの事について書いています。"
 keywords: "本, 感想, ザ・ビジョン, ビジョン, 会社"
+image: "https://blog.regonn.tokyo/images/2014-10-06-the-vision.jpg"
 ---
 
 <amp-img src="https://blog.regonn.tokyo/images/2014-10-06-the-vision.jpg" alt="freeCodeCamp" width="670px" height="480px" layout="responsive" ></amp-img>

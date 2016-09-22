@@ -5,6 +5,7 @@ date:   2015-08-02 08:00:00
 categories: 'programmer'
 desc: "新米プログラマが成長するために、一人前のプログラマが普段から行っているRSAPについてソニックガーデンでのやりとりも含めて考えてみました。"
 keywords: "プログラミング, 質問, 新米プログラマ, ノウハウ"
+image: "https://blog.regonn.tokyo/images/2015-08-02-rsap.jpg"
 ---
 <amp-img src="https://blog.regonn.tokyo/images/2015-08-02-rsap.jpg" alt="結果にコミットできてない人" width="670px" height="450px" layout="responsive" ></amp-img>
 
