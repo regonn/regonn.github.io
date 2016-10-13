@@ -11,6 +11,6 @@ image: "https://blog.regonn.tokyo/images/2016-10-13-meguro-es6.jpeg"
 
 [Meguro.es #6](http://meguroes.connpass.com/event/39081/) で発表しました。
 
-[発表資料](http://www.slideshare.net/kentatanoue1/ecmascriptjavascript-meguro-es6)
+[発表資料](http://www.slideshare.net/kentatanoue1/ecmascriptjavascript-meguro-es6/)
 
 オープンソースで運営されているプログラミング学習サイトの FreeCodeCamp の説明と、ECMAScriptがプログラミング初心者の最初に学ぶ言語として適しているのかについて考えました。
