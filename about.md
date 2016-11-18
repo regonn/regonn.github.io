@@ -5,9 +5,12 @@ permalink: /about/
 ---
 
 ゆとりプログラマ。
-Ruby on Rails を仕事で使っていて、Javascript に興味持ってます。
+Ruby on Rails を仕事で使っていて、Javascript と Rust に興味持ってます。
 
-Free Code Camp Tokyoの管理者やってます。世界の人達とプログラミングを一緒に学びたい人は参加してみてください。
+最近は Youtuber 目指して友達とプログラミング技術に関する動画を投稿してます。[田中TOM チャンネル](https://www.youtube.com/channel/UCWXXSB94_CUAYD7XgdLzvBg)
+
+また、Free Code Camp Tokyoというオープンソースで運営されているプログラミング学習サービスの東京支部の管理者やってます。
+プログラミングを学びたい人は参加してみてください。
 
 [Free Code Camp](http://www.freecodecamp.com/)
 
