@@ -5,7 +5,7 @@ date: "2016-11-18 21:00:00 +0900"
 categories: 'programmer'
 desc: "ときどきナガノという企画で長野でリモートワークを試してみました。計4回行く予定で前半2回は上田と松本に行ったので報告。"
 keywords: "リモートワーク, プログラマ, 長野, ときどきナガノ, 上田, 松本"
-image: "https://blog.regonn.tokyo/images/2016-11-18-tokidoki-nagano-eyecatch.png"
+image: "https://blog.regonn.tokyo/images/2016-11-18-tokidoki-nagano-eyecatch2.png"
 ---
 <amp-img src="/images/2016-11-18-tokidoki-nagano.svg" alt="ときどきナガノ" width="670px" height="480px" layout="responsive" ></amp-img>
 [ときどきナガノ](http://tokidoki.otameshinagano.com/) という企画で長野でリモートワークを試してみることにしました。
