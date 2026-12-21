@@ -40,7 +40,7 @@ image: "/images/eyecatches/xxx.png"   # 省略可
 
 ## 作ったもの
 
-`src/lib/works.ts` に本やアプリを足すと「作ったもの」(`/works/`) に載ります。本の紹介ページは `src/pages/works/openusd-jissen-nyumon.astro` です。Amazon の URL は `src/lib/works.ts` の `amazonUrl` に入れてください（空のあいだは「準備中」と表示します）。
+`src/lib/works.ts` に本やアプリを足すと「作ったもの」(`/works/`) に載ります。本の紹介ページは `src/pages/works/openusd-jissen-nyumon.astro` です。Amazon のリンク（日本語版・英語版）は `src/lib/works.ts` にあり、そのページと「作ったもの」にはアソシエイトの開示文を出しています。
 
 ## 旧サイトからの移行について
 

@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { WORKS } from '../../lib/works';
+import { WORKS, ASSOCIATE_DISCLOSURE, hasAmazonLink } from '../../lib/works';
 import { SITE, absUrl } from '../../lib/site';
 
 const jsonLd = {
@@ -21,6 +21,12 @@ const jsonLd = {
       <p class="meta">{w.kind}</p>
       <h2><a href={w.href}>{w.title}</a></h2>
       <p>{w.summary}</p>
+      {w.links && w.links.length > 0 && (
+        <p>{w.links.map((l, i) => <>{i > 0 && ' · '}<a href={l.url}>{l.label}</a></>)}</p>
+      )}
     </section>
   ))}
+  {hasAmazonLink(WORKS.flatMap((w) => (w.links ?? []).map((l) => l.url))) && (
+    <p class="meta">{ASSOCIATE_DISCLOSURE}</p>
+  )}
 </Base>

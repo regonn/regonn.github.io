@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import chapters from '../../lib/openusd-chapters.json';
-import { OPENUSD_BOOK as B } from '../../lib/works';
+import { OPENUSD_BOOK as B, ASSOCIATE_DISCLOSURE } from '../../lib/works';
 import { SITE, absUrl } from '../../lib/site';
 
 const fullTitle = `${B.title} ― ${B.subtitle}`;
@@ -16,7 +16,7 @@ const jsonLd = {
   description,
   url: absUrl(B.path),
   hasPart: chapters.map((c) => ({ '@type': 'Chapter', name: c.chapter })),
-  ...(B.amazonUrl ? { sameAs: [B.amazonUrl] } : {}),
+  workExample: [{ '@type': 'Book', name: B.english.title, inLanguage: 'en' }],
 };
 ---
 <Base title={`『${B.title}』`} description={description} type="book" jsonLd={jsonLd}>
@@ -39,6 +39,7 @@ const jsonLd = {
       {' '}
       <a class="button secondary" href={B.sampleCode}>サンプルコード（GitHub）</a>
     </p>
+    <p>英語版『{B.english.title}』も出ています: <a href={B.english.amazonUrl}>Amazon で見る（英語版）</a></p>
 
     <h2>この本で学べること</h2>
     <ul>
@@ -70,5 +71,7 @@ const jsonLd = {
       序章は Omniverse Kit の Script Editor を、本文の CLI の実習は conda-forge の <code>openusd</code> を使います。
       くわしい手順は<a href={B.sampleCode}>サンプルコードの README</a> にあります。サンプルコードは MIT License です。
     </p>
+
+    <p class="meta">{ASSOCIATE_DISCLOSURE}</p>
   </article>
 </Base>
