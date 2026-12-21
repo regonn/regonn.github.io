@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import { WORKS } from '../../lib/works';
+import { SITE, absUrl } from '../../lib/site';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: '作ったもの',
+  url: absUrl('/works/'),
+  inLanguage: 'ja',
+  author: { '@type': 'Person', name: SITE.author },
+  hasPart: WORKS.map((w) => ({ '@type': 'CreativeWork', name: w.title, url: absUrl(w.href) })),
+};
+---
+<Base title="作ったもの" description="regonn が作った本やアプリの紹介です。" jsonLd={jsonLd}>
+  <h1>作ったもの</h1>
+  <p class="lead">本やアプリなど、自分で作って公開しているものをまとめています。</p>
+  {WORKS.map((w) => (
+    <section class="card">
+      <p class="meta">{w.kind}</p>
+      <h2><a href={w.href}>{w.title}</a></h2>
+      <p>{w.summary}</p>
+    </section>
+  ))}
+</Base>

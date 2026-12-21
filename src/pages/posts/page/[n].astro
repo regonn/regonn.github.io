@@ -1,0 +1,12 @@
+---
+import ListPage from '../../../components/ListPage.astro';
+import { getListedPosts } from '../../../lib/posts';
+import { pagesFor } from '../../../lib/listing';
+
+export async function getStaticPaths() {
+  const pages = pagesFor('/posts/', await getListedPosts());
+  return pages.slice(1).map((p) => ({ params: { n: String(p.n) }, props: p }));
+}
+const { n, items, prev, next } = Astro.props;
+---
+<ListPage title="記事一覧" posts={items} n={n} prev={prev} next={next} />

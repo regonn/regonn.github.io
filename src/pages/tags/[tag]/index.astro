@@ -1,0 +1,14 @@
+---
+import ListPage from '../../../components/ListPage.astro';
+import { tagsMap } from '../../../lib/taxonomy';
+import { pagesFor } from '../../../lib/listing';
+
+export async function getStaticPaths() {
+  return [...(await tagsMap())].map(([tag, t]) => ({
+    params: { tag },
+    props: { name: t.name, page: pagesFor(`/tags/${tag}/`, t.posts)[0] },
+  }));
+}
+const { name, page } = Astro.props;
+---
+<ListPage title={`タグ: ${name}`} posts={page.items} n={1} next={page.next} />

@@ -1,0 +1,8 @@
+---
+import ListPage from '../../components/ListPage.astro';
+import { getListedPosts } from '../../lib/posts';
+import { pagesFor } from '../../lib/listing';
+
+const [p] = pagesFor('/posts/', await getListedPosts());
+---
+<ListPage title="記事一覧" posts={p.items} n={1} next={p.next} />

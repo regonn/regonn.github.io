@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+import { tagsMap } from '../../lib/taxonomy';
+
+const tags = await tagsMap();
+---
+<Base title="タグ">
+  <h1>タグ</h1>
+  <ul class="tags">
+    {[...tags].map(([slug, t]) => <li><a href={`/tags/${slug}/`}>{t.name}（{t.posts.length}）</a></li>)}
+  </ul>
+</Base>

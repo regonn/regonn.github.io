@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import PostList from './PostList.astro';
+import type { Post } from '../lib/posts';
+
+interface Props {
+  title: string;
+  heading?: string;
+  description?: string;
+  posts: Post[];
+  n: number;
+  prev?: string;
+  next?: string;
+}
+const { title, heading, description, posts, n, prev, next } = Astro.props;
+const fullTitle = n > 1 ? `${title}（${n}ページ目）` : title;
+---
+<Base title={fullTitle} description={description}>
+  {heading !== '' && <h1>{heading ?? fullTitle}</h1>}
+  <slot />
+  <PostList posts={posts} prev={prev} next={next} />
+</Base>

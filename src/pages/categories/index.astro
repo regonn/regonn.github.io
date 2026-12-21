@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import { categoriesMap, tagsMap } from '../../lib/taxonomy';
+
+const cats = await categoriesMap();
+const tags = await tagsMap();
+---
+<Base title="カテゴリ">
+  <h1>カテゴリ</h1>
+  <ul>
+    {[...cats].map(([c, posts]) => <li><a href={`/categories/${c}/`}>{c}</a>（{posts.length}）</li>)}
+  </ul>
+  <h2>タグ</h2>
+  <ul class="tags">
+    {[...tags].map(([slug, t]) => <li><a href={`/tags/${slug}/`}>{t.name}（{t.posts.length}）</a></li>)}
+  </ul>
+</Base>
