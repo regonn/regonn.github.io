@@ -1,0 +1,77 @@
+---
+import Base from '../../layouts/Base.astro';
+import chapters from '../../lib/openusd-chapters.json';
+import { OPENUSD_BOOK as B, ASSOCIATE_DISCLOSURE } from '../../lib/works';
+import { SITE, absUrl } from '../../lib/site';
+
+const fullTitle = `${B.title} ― ${B.subtitle}`;
+const description = `書籍『${fullTitle}』の紹介。OpenUSD を序章から第24章まで、実習ファイルを動かしながら学びます。`;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Book',
+  name: fullTitle,
+  inLanguage: 'ja',
+  author: { '@type': 'Person', name: SITE.author, url: absUrl('/about/') },
+  about: 'OpenUSD',
+  description,
+  url: absUrl(B.path),
+  hasPart: chapters.map((c) => ({ '@type': 'Chapter', name: c.chapter })),
+  workExample: [{ '@type': 'Book', name: B.english.title, inLanguage: 'en' }],
+};
+---
+<Base title={`『${B.title}』`} description={description} type="book" jsonLd={jsonLd}>
+  <article>
+    <p class="meta"><a href="/works/">作ったもの</a> / 書籍</p>
+    <h1>『{B.title}』</h1>
+    <p class="lead">{B.subtitle}</p>
+
+    <p>
+      3D シーンの記述フォーマット OpenUSD を、序章から第24章まで手を動かしながら学ぶ本です。
+      各章の実習ファイルを GitHub で公開しているので、本を読みながら同じ結果をその場で確かめられます。
+    </p>
+
+    <p>
+      {B.amazonUrl ? (
+        <a class="button" href={B.amazonUrl}>Amazon で見る</a>
+      ) : (
+        <span class="note">Amazon のページへのリンクは準備中です。</span>
+      )}
+      {' '}
+      <a class="button secondary" href={B.sampleCode}>サンプルコード（GitHub）</a>
+    </p>
+    <p>英語版『{B.english.title}』も出ています: <a href={B.english.amazonUrl}>Amazon で見る（英語版）</a></p>
+
+    <h2>この本で学べること</h2>
+    <ul>
+      <li>USD のファイル形式と Python API（<code>usd-core</code>）の基本</li>
+      <li>Prim の階層、属性、Mesh、マテリアル（UsdShade）</li>
+      <li>レイヤー、参照とペイロード、バリアント、合成の優先順位（LIVRPS）</li>
+      <li>usdcat・usdzip などのツール、アセット解決、USDZ での配布</li>
+      <li>カメラとライト（UsdLux）、Hydra によるレンダリングの基礎</li>
+      <li>診断・検証（UsdChecker）、バッチ処理、版管理、カスタムスキーマ</li>
+    </ul>
+    <p>第4章で家の壁と屋根を作るところから、家を並べた通りを組み立てていき、第24章の総合演習で道路とカメラを仕上げてシーンを完成させます。</p>
+
+    <h2>目次と各章の実習</h2>
+    <table>
+      <thead><tr><th>章</th><th>実習</th></tr></thead>
+      <tbody>
+        {chapters.map((c) => (
+          <tr>
+            <td><a href={`${B.sampleCode}/tree/main/${c.folder}`}>{c.chapter}</a></td>
+            <td>{c.exercise}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+
+    <h2>実習の環境</h2>
+    <p>
+      第1章以降の Python サンプルは Windows の PowerShell で動かし、パッケージと仮想環境は uv で管理します。
+      序章は Omniverse Kit の Script Editor を、本文の CLI の実習は conda-forge の <code>openusd</code> を使います。
+      くわしい手順は<a href={B.sampleCode}>サンプルコードの README</a> にあります。サンプルコードは MIT License です。
+    </p>
+
+    <p class="meta">{ASSOCIATE_DISCLOSURE}</p>
+  </article>
+</Base>

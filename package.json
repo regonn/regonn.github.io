@@ -1,0 +1,16 @@
+{
+  "name": "blog-regonn-tokyo",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "node scripts/check-urls.mjs"
+  },
+  "dependencies": {
+    "@astrojs/rss": "^4.0.20",
+    "astro": "^7.5.2"
+  }
+}

@@ -1,0 +1,65 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { getAllPosts, postUrl, tagSlug, excerpt, formatDate, isoDate } from '../../lib/posts';
+import { SITE, absUrl } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const posts = await getAllPosts();
+  return posts.map((post) => {
+    const [category, slug] = post.id.split('/');
+    return { params: { category, slug }, props: { post } };
+  });
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+const d = post.data;
+const description = excerpt(post);
+const url = absUrl(postUrl(post));
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: d.title,
+  description,
+  datePublished: isoDate(d.date),
+  dateModified: isoDate(d.lastmod ?? d.date),
+  url,
+  mainEntityOfPage: url,
+  inLanguage: 'ja',
+  image: absUrl(d.image ?? SITE.avatar),
+  keywords: d.tags.join(', ') || undefined,
+  articleSection: d.category,
+  author: { '@type': 'Person', name: SITE.author, url: absUrl('/about/') },
+  publisher: { '@type': 'Organization', name: SITE.publisher, logo: { '@type': 'ImageObject', url: absUrl(SITE.avatar) } },
+};
+---
+<Base title={d.title} description={description} image={d.image} type="article" jsonLd={jsonLd}>
+  <article>
+    <header>
+      <h1>{d.title}</h1>
+      <div class="meta">
+        <time datetime={isoDate(d.date)}>{formatDate(d.date)}</time>
+        {' · '}
+        <a href={`/categories/${d.category}/`}>{d.category}</a>
+      </div>
+      {d.tags.length > 0 && (
+        <ul class="tags">
+          {d.tags.map((t) => <li><a href={`/tags/${tagSlug(t)}/`}>{t}</a></li>)}
+        </ul>
+      )}
+    </header>
+    {d.image && <img class="eyecatch" src={d.image} alt="" loading="eager" />}
+    {d.youtube && (
+      <iframe
+        src={`https://www.youtube-nocookie.com/embed/${d.youtube}`}
+        title="YouTube video"
+        width="560"
+        height="315"
+        loading="lazy"
+        allowfullscreen
+      ></iframe>
+    )}
+    <Content />
+  </article>
+</Base>

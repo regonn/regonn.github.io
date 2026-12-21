@@ -1,0 +1,29 @@
+---
+import { postUrl, excerpt, formatDate, isoDate, type Post } from '../lib/posts';
+
+interface Props {
+  posts: Post[];
+  prev?: string;
+  next?: string;
+}
+const { posts, prev, next } = Astro.props;
+---
+<ul class="post-list">
+  {posts.map((post) => (
+    <li>
+      <h2><a href={postUrl(post)}>{post.data.title}</a></h2>
+      <div class="meta">
+        <time datetime={isoDate(post.data.date)}>{formatDate(post.data.date)}</time>
+        {' · '}
+        <a href={`/categories/${post.data.category}/`}>{post.data.category}</a>
+      </div>
+      <p>{excerpt(post)}</p>
+    </li>
+  ))}
+</ul>
+{(prev || next) && (
+  <nav class="pager" aria-label="ページ送り">
+    <span>{prev && <a href={prev} rel="prev">← 新しい記事</a>}</span>
+    <span>{next && <a href={next} rel="next">古い記事 →</a>}</span>
+  </nav>
+)}

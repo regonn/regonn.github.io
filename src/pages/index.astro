@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import PostList from '../components/PostList.astro';
+import { getListedPosts } from '../lib/posts';
+import { pagesFor } from '../lib/listing';
+import { SITE, absUrl } from '../lib/site';
+
+const [first] = pagesFor('/', await getListedPosts());
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: SITE.title,
+    url: SITE.url + '/',
+    inLanguage: 'ja',
+    author: { '@type': 'Person', name: SITE.author, url: absUrl('/about/') },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name: SITE.author,
+    url: absUrl('/about/'),
+    image: absUrl(SITE.avatar),
+    sameAs: [`https://github.com/${SITE.github}`, `https://twitter.com/${SITE.twitter}`],
+  },
+];
+---
+<Base jsonLd={jsonLd}>
+  <section class="card">
+    <h2>作ったもの</h2>
+    <p>書籍『OpenUSD実践入門 ― NVIDIA認定資格への最短ルート』などを<a href="/works/">作ったもの</a>にまとめています。</p>
+  </section>
+  <h1 style="font-size:1.3rem;margin-top:2rem">新しい記事</h1>
+  <PostList posts={first.items} next={first.next} />
+</Base>

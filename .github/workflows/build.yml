@@ -1,0 +1,27 @@
+# プルリクエストでビルドが通るかと、旧サイトのURLが残っているかを確かめる（公開はしない）
+name: Build check
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      # 0434e22 = Hugo で書き出した最後の公開版（2020-09-17）
+      - name: Check old URLs
+        run: |
+          git fetch --depth=1 origin 0434e223f06cb4e66b2365ef0b1f64da55129c52
+          mkdir -p /tmp/old-site
+          git archive 0434e223f06cb4e66b2365ef0b1f64da55129c52 | tar -x -C /tmp/old-site
+          node scripts/check-urls.mjs /tmp/old-site
