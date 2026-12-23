@@ -16,7 +16,7 @@ aliases:
 
 実は、既に MXNet.jl を AWS で動かして記事にしてました。
 
-[AWS の Deep Learning AMI を使って EC2 インスタンス上で 最新の Julia を動かせるように](https://tech-regonn.github.io/julia/2017/11/11/aws-julia.html)
+[AWS の Deep Learning AMI を使って EC2 インスタンス上で 最新の Julia を動かせるように](/data-science/2017-11-11-aws-julia/)
 
 けど、この記事を書いた後に使っていた Deep Learning AMI が大幅に変更された。
 

@@ -8,7 +8,7 @@ aliases:
   - "/julia/2018/02/18/julia-dataframes-jl.html"
 ---
 
-[以前の記事](https://tech-regonn.github.io/julia/2018/02/16/julia-csv-dataframes.html) で紹介した
+[Julia で CSV を読み込む記事](/data-science/2018-02-16-julia-csv-dataframes/) で紹介した
 
 ```julia
 DataFrame(load("./input/train.csv"))

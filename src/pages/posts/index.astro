@@ -1,8 +1,26 @@
 ---
 import ListPage from '../../components/ListPage.astro';
-import { getListedPosts } from '../../lib/posts';
+import { getListedPosts, postUrl } from '../../lib/posts';
 import { pagesFor } from '../../lib/listing';
 
-const [p] = pagesFor('/posts/', await getListedPosts());
+const posts = await getListedPosts();
+const [p] = pagesFor('/posts/', posts);
+const guides = [
+  { id: 'data-science/2019-10-16-kaggle-team', label: 'Kaggle でチームを組む', detail: '仲間の募集からタスク分担、コード管理まで' },
+  { id: 'programmer/2019-12-04-auto-presentation', label: 'スライドの読み上げを自動化する', detail: '撮り直しを減らすために reveal.js と Amazon Polly を組み合わせた例' },
+  { id: 'data-science/2018-05-04-ruby-conf-tw-workshop', label: 'Ruby でデータ分析を始める', detail: '台湾のワークショップで試した Jupyter と PyCall.rb' },
+];
 ---
-<ListPage title="記事一覧" posts={p.items} n={1} next={p.next} />
+<ListPage title="記事一覧" posts={p.items} n={1} next={p.next}>
+  <section class="card">
+    <h2>目的から記事を探す</h2>
+    <ul>
+      {guides.map(({ id, label, detail }) => {
+        const post = posts.find((entry) => entry.id === id);
+        return post && <li><a href={postUrl(post)}>{label}</a> — {detail}（{post.data.date.getUTCFullYear()}年）</li>;
+      })}
+    </ul>
+    <p>コードやサービスの仕様は執筆当時のものです。ほかのテーマは<a href="/categories/">カテゴリ一覧</a>から探せます。</p>
+  </section>
+  <h2>新着順</h2>
+</ListPage>
