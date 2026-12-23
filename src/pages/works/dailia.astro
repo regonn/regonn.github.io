@@ -1,0 +1,50 @@
+---
+import Base from '../../layouts/Base.astro';
+import { DAILIA as D } from '../../lib/works';
+import { SITE, absUrl } from '../../lib/site';
+
+const description = `アプリ『Dailia』の紹介。${D.tagline}行った場所や一言メモなどの日常の記録をためて、自分の AI エージェントと共有するためのデータベースアプリです。`;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: D.name,
+  applicationCategory: 'LifestyleApplication',
+  operatingSystem: ['iOS', 'Android'],
+  inLanguage: 'ja',
+  author: { '@type': 'Person', name: SITE.author, url: absUrl('/about/') },
+  description,
+  url: absUrl(D.path),
+  downloadUrl: [D.appStore, D.googlePlay],
+};
+---
+<Base title={D.name} description={description} jsonLd={jsonLd}>
+  <article>
+    <p class="meta"><a href="/works/">作ったもの</a> / アプリ</p>
+    <h1>{D.name}（デイリア）</h1>
+    <p class="lead">{D.tagline}</p>
+
+    <p>
+      Dailia は、行った場所や一言メモなどの日常の記録をためて、あなたが使っている AI エージェントと共有するためのデータベースアプリです。
+      要約や日記づくりのような処理はアプリの中では行わず、あなたが選んだエージェントに任せます。Dailia 自体は記録の置き場所として、データを守ることに集中する設計です。
+    </p>
+
+    <p>
+      <a class="button" href={D.appStore}>App Store でダウンロード（iPhone）</a>{' '}
+      <a class="button secondary" href={D.googlePlay}>Google Play でダウンロード（Android）</a>
+    </p>
+    <p>くわしくは<a href={D.site}>公式サイト（dailia.dev）</a>をご覧ください。エージェントとの接続方法やロードマップもそちらにあります。</p>
+
+    <h2>できること</h2>
+    <ul>
+      <li><strong>記録する</strong> — チェックイン（日時・場所・施設・一言メモ・タグ）と、思い出の写真 1 枚まで。施設は地図データから候補を出して選べます。</li>
+      <li><strong>つなぐ</strong> — MCP（Model Context Protocol）に対応した AI エージェントから、あなたが許可した範囲で記録を読んだり、新しい記録を追加したりできます。</li>
+      <li><strong>データに徹する</strong> — 要約や日記づくりなどの賢い処理は、あなたが選んだエージェントの仕事です。Dailia は記録の置き場所として、あなたのデータを守ることに集中します。</li>
+    </ul>
+
+    <h2>対応環境</h2>
+    <p>
+      iOS と Android の両方に対応し、App Store と Google Play で公開しています。
+      運営は Tisch 合同会社です。
+    </p>
+  </article>
+</Base>
